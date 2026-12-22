@@ -3,7 +3,7 @@
 const int SENSOR_PIN = 4;
 const int LED_PIN = 23;
 
-float baseline = 0;
+float baseline = 0; 
 const float threshold = 40;
 
 const unsigned long cooldown = 80;
