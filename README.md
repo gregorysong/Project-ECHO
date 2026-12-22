@@ -47,6 +47,41 @@ Mechanical Engineering
 | Triple Tap | Previous Track |
 | Quadruple Tap | Enable / Disable Media Controls |
 
+## System Architecture
+
+```mermaid
+flowchart TD
+    A[Physical Desk Tap] --> B[PZT Piezoelectric Sensor]
+    B --> C[Analog Signal Conditioning]
+    C --> D[ESP32 ADC]
+    D --> E[Signal Processing and Tap Detection]
+    E --> F{Gesture Classification}
+
+    F -->|1 Tap| G[Play / Pause]
+    F -->|2 Taps| H[Next Track]
+    F -->|3 Taps| I[Previous Track]
+    F -->|4 Taps| J[Toggle Media Controls]
+
+    G --> K{Controls Enabled?}
+    H --> K
+    I --> K
+    J -.-> K
+
+    K -->|Yes| L[Bluetooth BLE HID]
+    K -->|No| M[Ignore Media Command]
+    L --> N[Connected Computer]
+
+    style A fill:#1e3a5f,color:#fff
+    style B fill:#2563a6,color:#fff
+    style C fill:#2563a6,color:#fff
+    style D fill:#2563a6,color:#fff
+    style E fill:#2563a6,color:#fff
+    style F fill:#b45309,color:#fff
+    style K fill:#b45309,color:#fff
+    style L fill:#047857,color:#fff
+    style N fill:#047857,color:#fff
+```
+
 ## Project Motivation
 
 Project ECHO began with a simple engineering question:
