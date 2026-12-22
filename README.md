@@ -2,6 +2,14 @@
 
 ### Piezoelectric Wireless Gesture-Controlled Media Interface
 
+<p align="center">
+  <img src="prototype.png" width="500" alt="Project ECHO Hardware Prototype">
+</p>
+
+<p align="center">
+  <em>Phase I — Functional ESP32-Based Breadboard Prototype</em>
+</p>
+
 Project ECHO transforms ordinary desk surfaces into interactive
 wireless media controllers using piezoelectric sensing, embedded
 signal processing, and Bluetooth Low Energy (BLE).
