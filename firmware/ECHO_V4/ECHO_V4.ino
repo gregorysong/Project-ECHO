@@ -2,7 +2,7 @@
  * Project ECHO — V4
  * Wireless Piezoelectric Gesture Controller
  *
- * Author: Gregory Song
+ * Author: Gregory Song 
  * Date: December 2026
  * Platform: ESP32
  * Development Environment: Arduino IDE
